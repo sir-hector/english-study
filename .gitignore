@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.DS_Store
+
+# secrets / local-only
+test.json
+.env
+.env.*
+.claude/settings.local.json
+
+# app database (rebuilt by `npm run db:seed` + import) and its backups
+app/data/*.db
+app/data/*.db-*
+app/data/*.bak*
+
+# personal learning data: kept local, never published (repo is public)
+preply-history/
+lessons.json
+vocabulary.json
+learning-records/
